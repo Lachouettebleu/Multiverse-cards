@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multiverse Cards — Collectionne. Construis. Affronte.</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎴</text></svg>">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="brand">✦ MULTIVERSE <span>CARDS</span></div><nav class="no-print">
+<button onclick="show('home')">Accueil</button><button onclick="show('collection')">Ma collection</button><button onclick="show('catalogue')">Catalogue</button><button onclick="show('packs')">Boosters</button><button onclick="show('atelier')">Créer</button><button onclick="show('print')">Imprimer</button></nav></header>
+<main class="wrap" id="app"></main><div id="printroot"></div><footer>MULTIVERSE CARDS · Collection multivers · Prototype personnel non officiel.</footer>
+<div id="reveal"><div class="revealbox"><div class="eyebrow">Ouverture du booster</div><h2>Vos nouvelles cartes</h2><div class="revealgrid" id="revealed"></div><button class="primary" onclick="closeReveal()">Ajouter à ma collection</button></div></div>
+<script src="game.js"></script></body></html>
